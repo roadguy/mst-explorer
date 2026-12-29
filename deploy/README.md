@@ -119,7 +119,7 @@ WEB_TAG=sha-xxxxxxx     # 화면(web)
 **2. 받고 `.env` 만들기.** `.env` 는 커밋되지 않는다. `<…>` 는 서버에 맞게 바꾼다.
 
 ```bash
-git clone https://github.com/jade653/eth-balance-dashboard.git <배포 폴더>
+git clone https://github.com/roadguy/mst-explorer.git <배포 폴더>
 cd <배포 폴더>
 mkdir -p <데이터 폴더>/pgdata
 cat > .env <<END
@@ -208,7 +208,7 @@ RESET_ON_CHAIN_CHANGE=1        # DB 를 비우고 새로 쌓는다. 끝나면 �
 ```
 
 - **GitHub 은 서버를 모른다.** 서버가 GitHub 을 보러 간다. 서버 주소·비밀번호·RPC 키는 서버의 `.env` 에만 있다.
-- **이미지는 공개라 로그인이 필요 없다.** 서버에 저장된 GHCR 로그인이 만료돼 거절되면 로그인 없이 다시 받는다.
+- **이미지는 공개라 로그인이 필요 없다.** 저장소를 옮겨 이미지가 새로 생기면 GitHub 의 Packages 에서 공개(Public)인지 확인한다. 서버에 저장된 GHCR 로그인이 만료돼 거절되면 로그인 없이 다시 받는다.
 - **테스트를 통과한 것만 배포된다.** `main` 에 깨진 코드가 들어가도 서버에는 마지막 정상 버전이 남는다.
 - **바뀐 쪽만 교체된다.** `client/` 만 고치면 web, `server/` 만 고치면 api 와 worker. 문서만 고치면 아무것도 교체되지 않는다.
 - 컨테이너 로그는 서비스마다 최대 30MB 만 남는다.
