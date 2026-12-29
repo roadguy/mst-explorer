@@ -16,8 +16,8 @@
 
 services:
   api:
-    image: ghcr.io/jade653/eth-explorer-api:${API_TAG:-main}
+    image: ghcr.io/roadguy/eth-explorer-api:${API_TAG:-main}
   worker:
-    image: ghcr.io/jade653/eth-explorer-api:${API_TAG:-main}
+    image: ghcr.io/roadguy/eth-explorer-api:${API_TAG:-main}
   web:
-    image: ghcr.io/jade653/eth-explorer-web:${WEB_TAG:-main}
+    image: ghcr.io/roadguy/eth-explorer-web:${WEB_TAG:-main}
